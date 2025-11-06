@@ -200,4 +200,3 @@
 
 // console.log(newCar,newCar2)
 
-(Math.floor(Math.random()*10))
